@@ -1,2 +1,0 @@
-[2026-03-25 21:31:41] ERROR in fetch_products (https://this-host-does-not-exist-xyz.com/api): ConnectionError — HTTPSConnectionPool(host='this-host-does-not-exist-xyz.com', port=443): Max retries exceeded with url: /api (Caused by NameResolutionError("HTTPSConnection(host='this-host-does-not-exist-xyz.com', port=443): Failed to resolve 'this-host-does-not-exist-xyz.com' ([Errno 8] nodename nor servname provided, or not known)"))
-[2026-03-25 21:32:09] ERROR in task_1_read: EOF when reading a line
